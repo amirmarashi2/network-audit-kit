@@ -1,0 +1,9 @@
+# local configs / credentials never go public
+devices.json
+configs/
+report.md
+
+__pycache__/
+*.pyc
+.venv/
+venv/
