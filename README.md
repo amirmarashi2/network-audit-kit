@@ -14,6 +14,9 @@ common security and operational issues.
 ## Quick start
 
 ```bash
+git clone https://github.com/amirmarashi2/network-audit-kit.git
+cd network-audit-kit
+
 # audit the sample configs
 python audit.py samples
 
